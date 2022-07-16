@@ -4,6 +4,8 @@ from actions import base_actions, login_actions, home_actions, consent_actions, 
 from settings import config
 
 
+import utils.transport
+import utils.session
 def run():
     login_actions.login("conor")
     logging.info("logged in")
